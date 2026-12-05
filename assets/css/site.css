@@ -844,3 +844,24 @@ body:not(.home-page) {
     text-shadow: 0 1px 8px rgba(0, 0, 0, .8);
   }
 }
+/* Prevent the Wildlife Gallery heading and intro from clipping on small phones. */
+@media (max-width: 760px) {
+  .wildlife-showcase .wildlife-layout,
+  .wildlife-showcase .wildlife-heading {
+    width: 100%;
+    min-width: 0;
+  }
+  .wildlife-showcase .wildlife-heading h2 {
+    width: 100%;
+    max-width: 100%;
+    font-size: clamp(30px, 9.5vw, 38px);
+    line-height: 1.08;
+    letter-spacing: -.04em;
+    overflow-wrap: break-word;
+  }
+  .wildlife-showcase .wildlife-heading > p:not(.eyebrow) {
+    width: 100%;
+    max-width: 100%;
+    overflow-wrap: break-word;
+  }
+}
