@@ -1,0 +1,20 @@
+{
+  "id": "./admin.html",
+  "name": "Borneo Wild Capture Admin",
+  "short_name": "BWC Admin",
+  "description": "Manage Borneo Wild Capture bookings and website content.",
+  "start_url": "./admin.html",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f4f0e7",
+  "theme_color": "#09271e",
+  "orientation": "portrait",
+  "icons": [
+    {
+      "src": "assets/admin-app-icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
