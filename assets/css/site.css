@@ -683,3 +683,73 @@ body:not(.home-page) {
     line-height: 1.25;
   }
 }
+
+/* Desktop expedition cards: align package details and booking actions cleanly. */
+@media (min-width: 761px) {
+  .expeditions-page .detail-grid {
+    align-items: stretch;
+    gap: 20px;
+  }
+  .expeditions-page .detail-card {
+    display: flex;
+    flex-direction: column;
+    min-width: 0;
+    padding: 30px;
+    border-radius: 7px;
+    box-shadow: 0 12px 34px rgba(20, 42, 29, 0.07);
+    transition: transform 220ms ease, box-shadow 220ms ease, border-color 220ms ease;
+  }
+  .expeditions-page .detail-card:hover {
+    transform: translateY(-3px);
+    border-color: rgba(150, 116, 65, 0.45);
+    box-shadow: 0 18px 42px rgba(20, 42, 29, 0.11);
+  }
+  .expeditions-page .detail-card .kicker {
+    padding-bottom: 12px;
+    border-bottom: 1px solid #e8e1d3;
+  }
+  .expeditions-page .detail-card h3 {
+    min-height: 64px;
+    margin-bottom: 12px;
+    font-size: 29px;
+  }
+  .expeditions-page .detail-card h3 + p {
+    flex: 1;
+  }
+  .expeditions-page .detail-card .package-price-note {
+    margin-top: 22px;
+    padding-top: 15px;
+    border-top: 1px solid #e8e1d3;
+    font-weight: 600;
+  }
+  .expeditions-page .detail-card .expedition-cta-row {
+    display: grid;
+    gap: 10px;
+    margin-top: 18px;
+  }
+  .expeditions-page .detail-card .button {
+    justify-content: center;
+    min-height: 46px;
+    padding-inline: 12px;
+    white-space: nowrap;
+  }
+}
+@media (min-width: 1101px) {
+  .expeditions-page .detail-grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+  .expeditions-page .detail-card .expedition-cta-row {
+    grid-template-columns: 1.1fr 0.9fr;
+  }
+}
+@media (min-width: 761px) and (max-width: 1100px) {
+  .expeditions-page .detail-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  .expeditions-page .detail-card:nth-child(3) {
+    grid-column: 1 / -1;
+  }
+  .expeditions-page .detail-card .expedition-cta-row {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
