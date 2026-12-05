@@ -813,3 +813,9 @@ body:not(.home-page) {
     line-height: 1.8;
   }
 }
+/* Center the guest review badge beneath the booking form and intro. */
+.tripadvisor-rating {
+  display: flex;
+  justify-content: center;
+  margin: 34px auto 0;
+}
