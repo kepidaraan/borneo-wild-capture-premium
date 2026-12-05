@@ -819,3 +819,28 @@ body:not(.home-page) {
   justify-content: flex-start;
   margin: 34px 0 0;
 }
+
+/* Keep Wildlife Gallery copy inside its cards on narrow screens. */
+@media (max-width: 760px) {
+  .wildlife-heading h2 {
+    max-width: 100%;
+    font-size: clamp(36px, 11vw, 42px);
+    line-height: 1.04;
+  }
+  .wildlife-heading > p:not(.eyebrow) {
+    max-width: 100%;
+    font-size: 13px;
+    line-height: 1.75;
+  }
+  .wildlife-tile span {
+    left: 10px;
+    right: 10px;
+    bottom: 10px;
+    font-size: 10px;
+    line-height: 1.35;
+    letter-spacing: .04em;
+    white-space: normal;
+    overflow-wrap: break-word;
+    text-shadow: 0 1px 8px rgba(0, 0, 0, .8);
+  }
+}
