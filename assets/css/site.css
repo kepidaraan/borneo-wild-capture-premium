@@ -753,3 +753,63 @@ body:not(.home-page) {
     grid-template-columns: repeat(2, minmax(0, 1fr));
   }
 }
+
+/* 4D3N itinerary cards: a balanced two-column rhythm on desktop. */
+@media (min-width: 761px) {
+  .itinerary-4d3n-page .day-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 18px 22px;
+    margin-top: 36px;
+  }
+  .itinerary-4d3n-page .day-card {
+    position: relative;
+    min-height: 210px;
+    padding: 29px 34px 30px 106px;
+    border: 1px solid rgba(150, 116, 65, .2);
+    border-radius: 5px;
+    background: linear-gradient(135deg, #fffdf8 0%, var(--paper) 68%, #f5f0e5 100%);
+    box-shadow: 0 13px 32px rgba(20, 42, 29, .055);
+    transition: transform 220ms ease, box-shadow 220ms ease;
+  }
+  .itinerary-4d3n-page .day-card:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 19px 38px rgba(20, 42, 29, .1);
+  }
+  .itinerary-4d3n-page .day-card small {
+    position: absolute;
+    top: 28px;
+    left: 29px;
+    display: grid;
+    place-items: center;
+    width: 55px;
+    height: 55px;
+    border: 1px solid rgba(150, 116, 65, .42);
+    border-radius: 50%;
+    background: #f4efe4;
+    color: #967441;
+    font: 400 13px/1 var(--serif);
+    letter-spacing: .02em;
+  }
+  .itinerary-4d3n-page .day-card h3 {
+    margin: 0 0 13px;
+    padding-bottom: 13px;
+    border-bottom: 1px solid rgba(21, 44, 34, .11);
+    font-size: 27px;
+    line-height: 1.2;
+  }
+  .itinerary-4d3n-page .day-card p {
+    max-width: 58ch;
+    font-size: 12px;
+    line-height: 1.8;
+  }
+  .itinerary-4d3n-page .callout {
+    max-width: 900px;
+    margin-top: 30px !important;
+    padding: 19px 24px;
+    border-left: 2px solid var(--gold);
+    background: rgba(255, 255, 255, .45);
+    color: #59665d;
+    font-size: 11px;
+    line-height: 1.8;
+  }
+}
