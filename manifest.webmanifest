@@ -11,7 +11,7 @@
   "orientation": "portrait",
   "icons": [
     {
-      "src": "assets/admin-app-icon.svg",
+      "src": "assets/admin-app-icon.svg?v=20261206-logo",
       "sizes": "any",
       "type": "image/svg+xml",
       "purpose": "any maskable"
