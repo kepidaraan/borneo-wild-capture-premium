@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://borneo-wild-capture-premium.pages.dev/sitemap.xml
+Sitemap: https://borneowildcapture.com/sitemap.xml
