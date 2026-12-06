@@ -17,17 +17,17 @@ export default {
     return new HTMLRewriter()
       .on("title", {
         element(element) {
-          element.setInnerContent("Borneo Wildlife Expeditions | Borneo Wild Capture");
+          element.setInnerContent("Borneo Orangutan Tours | Tanjung Puting");
         },
       })
       .on('meta[property="og:title"]', {
         element(element) {
-          element.setAttribute("content", "Borneo Wildlife Expeditions | Borneo Wild Capture");
+          element.setAttribute("content", "Borneo Orangutan Tours | Tanjung Puting");
         },
       })
       .on('meta[name="twitter:title"]', {
         element(element) {
-          element.setAttribute("content", "Borneo Wildlife Expeditions | Borneo Wild Capture");
+          element.setAttribute("content", "Borneo Orangutan Tours | Tanjung Puting");
         },
       })
       .on('meta[name="application-name"]', {
