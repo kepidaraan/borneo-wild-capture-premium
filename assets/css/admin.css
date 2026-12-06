@@ -96,3 +96,167 @@ button.danger:hover {
 @media (prefers-reduced-motion: reduce) {
   button { transition: none; }
 }
+
+/* Warm editorial finish for the private admin dashboard. */
+body {
+  min-height: 100vh;
+  background:
+    radial-gradient(ellipse at 8% 0%, rgba(200, 163, 101, .10), transparent 32rem),
+    #f2efe7;
+}
+.admin-shell {
+  width: min(1220px, 94vw);
+  margin: 34px auto 48px;
+}
+.topbar {
+  position: relative;
+  overflow: hidden;
+  min-height: 126px;
+  padding: 27px 32px;
+  border: 1px solid rgba(233, 214, 173, .24);
+  border-left: 4px solid var(--gold);
+  border-radius: 8px;
+  background: linear-gradient(115deg, #09271e 0%, #10372a 72%, #174231 100%);
+  box-shadow: 0 15px 38px rgba(9, 39, 30, .12);
+}
+.topbar::after {
+  content: "";
+  position: absolute;
+  width: 250px;
+  height: 250px;
+  right: 9%;
+  top: -178px;
+  border: 1px solid rgba(233, 214, 173, .12);
+  border-radius: 50%;
+  box-shadow: 0 0 0 25px rgba(233, 214, 173, .025), 0 0 0 50px rgba(233, 214, 173, .02);
+  pointer-events: none;
+}
+.topbar > * { position: relative; z-index: 1; }
+.topbar h1 { font-size: 32px; }
+.top-actions { gap: 12px; }
+.top-actions > span { overflow-wrap: anywhere; }
+.stats {
+  gap: 15px;
+  margin: 18px 0 22px;
+}
+.stats article {
+  position: relative;
+  overflow: hidden;
+  min-height: 112px;
+  padding: 19px 21px;
+  border: 1px solid #e2dfd5;
+  border-radius: 7px;
+  background: linear-gradient(145deg, #fffdf8, #faf8f1);
+  box-shadow: 0 5px 18px rgba(20, 42, 29, .035);
+  transition: transform .2s ease, box-shadow .2s ease;
+}
+.stats article:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 10px 24px rgba(20, 42, 29, .075);
+}
+.stats article::after {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 38px;
+  height: 2px;
+  background: var(--gold);
+}
+.stats span {
+  font-size: 10px;
+  letter-spacing: .055em;
+  text-transform: uppercase;
+}
+.stats strong { margin-top: 8px; font-size: 31px; color: var(--forest); }
+.tabs {
+  gap: 7px;
+  margin: 25px 0 0;
+  padding: 0 12px;
+  border: 1px solid #dfddd3;
+  border-bottom: 0;
+  border-radius: 8px 8px 0 0;
+  background: #e9e6dc;
+}
+button.tab {
+  min-height: 43px;
+  margin-top: 7px;
+  padding: 10px 17px;
+}
+button.tab.active {
+  box-shadow: 0 3px 9px rgba(9, 39, 30, .14);
+}
+.panel {
+  padding: 28px;
+  border: 1px solid #dfddd3;
+  border-radius: 0 0 8px 8px;
+  box-shadow: 0 14px 35px rgba(20, 42, 29, .045);
+}
+.panel-heading { margin-bottom: 23px; }
+.panel h2 { font-size: 27px; }
+.table-wrap {
+  border: 1px solid #e4e1d8;
+  border-radius: 6px;
+  background: #fffefa;
+}
+table { min-width: 760px; }
+th {
+  padding-top: 14px;
+  padding-bottom: 14px;
+  background: #f3f0e8;
+  color: #59695e;
+}
+td { padding-top: 14px; padding-bottom: 14px; }
+tbody tr { transition: background-color .16s ease; }
+tbody tr:hover { background: #f8f6ef; }
+.editor {
+  gap: 2px 20px;
+  padding: 22px;
+  border-radius: 7px;
+  background: #f6f4ed;
+}
+.editor input:not([type="checkbox"]),
+.editor textarea {
+  border-radius: 5px;
+  border-color: #d8d8ce;
+  background: #fffefa;
+}
+.editor input:focus,
+.editor textarea:focus {
+  outline: 2px solid rgba(200, 163, 101, .3);
+  border-color: #b89153;
+}
+.manage-item {
+  padding: 17px 4px;
+}
+.manage-item strong { color: var(--forest); }
+footer { padding: 27px 10px 12px; letter-spacing: .035em; }
+.login-card {
+  border-radius: 8px;
+  box-shadow: 0 22px 65px rgba(16, 41, 27, .09);
+}
+.brand-mark {
+  border-radius: 50%;
+  box-shadow: inset 0 0 0 1px rgba(200, 163, 101, .6);
+}
+@media (max-width: 700px) {
+  .admin-shell { width: 94vw; margin: 12px auto 28px; }
+  .topbar { min-height: 0; padding: 21px 20px; border-radius: 7px; }
+  .topbar h1 { font-size: 29px; }
+  .stats { gap: 9px; margin: 12px 0 16px; }
+  .stats article { min-height: 94px; padding: 15px 14px; }
+  .stats strong { font-size: 27px; }
+  .tabs {
+    overflow-x: auto;
+    padding: 0 7px;
+    gap: 4px;
+    scrollbar-width: thin;
+    -webkit-overflow-scrolling: touch;
+  }
+  button.tab { flex: 0 0 auto; padding-inline: 12px; font-size: 10px; }
+  .panel { padding: 18px 14px; }
+  .panel-heading { gap: 12px; align-items: flex-start; }
+  .panel h2 { font-size: 23px; }
+  .editor { padding: 16px 13px; }
+  .manage-item { gap: 10px; }
+}
