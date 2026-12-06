@@ -865,3 +865,24 @@ body:not(.home-page) {
     overflow-wrap: break-word;
   }
 }
+/* Use the supplied circular medallions in the homepage promise strip. */
+.promise-symbol--image {
+  border-color: transparent;
+  background: transparent;
+  box-shadow: none;
+  overflow: visible;
+}
+.promise-symbol--image::after { display: none; }
+.promise-symbol--image img {
+  position: relative;
+  z-index: 1;
+  display: block;
+  width: 82px;
+  height: 82px;
+  max-width: none;
+  object-fit: contain;
+}
+.promise-item:hover .promise-symbol--image {
+  border-color: transparent;
+  background: transparent;
+}
