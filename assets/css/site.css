@@ -915,3 +915,8 @@ body:not(.home-page) {
   .promise-symbol--image { width: 48px; height: 48px; }
   .promise-symbol--image img { width: 48px; height: 48px; }
 }
+
+/* Crop the neighboring slivers baked into the supplied symbol PNGs. */
+.promise-symbol--image img {
+  clip-path: circle(30.5% at 50% 50%);
+}
