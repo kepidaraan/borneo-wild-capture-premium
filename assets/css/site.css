@@ -886,3 +886,32 @@ body:not(.home-page) {
   border-color: transparent;
   background: transparent;
 }
+
+/* Keep the supplied medallion art inside its own grid column. */
+.promise-item:has(.promise-symbol--image) {
+  grid-template-columns: 72px minmax(0, 1fr);
+  gap: 10px;
+}
+.promise-symbol--image {
+  width: 72px;
+  height: 72px;
+}
+.promise-symbol--image img {
+  width: 72px;
+  height: 72px;
+}
+@media (max-width: 980px) {
+  .promise-item:has(.promise-symbol--image) { grid-template-columns: 62px minmax(0, 1fr); gap: 8px; }
+  .promise-symbol--image { width: 62px; height: 62px; }
+  .promise-symbol--image img { width: 62px; height: 62px; }
+}
+@media (max-width: 760px) {
+  .promise-item:has(.promise-symbol--image) { grid-template-columns: 54px minmax(0, 1fr); gap: 7px; }
+  .promise-symbol--image { width: 54px; height: 54px; }
+  .promise-symbol--image img { width: 54px; height: 54px; }
+}
+@media (max-width: 420px) {
+  .promise-item:has(.promise-symbol--image) { grid-template-columns: 48px minmax(0, 1fr); gap: 6px; }
+  .promise-symbol--image { width: 48px; height: 48px; }
+  .promise-symbol--image img { width: 48px; height: 48px; }
+}
